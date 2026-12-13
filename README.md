@@ -1,0 +1,3 @@
+[![a](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d.svg)](https://make.fun/competitions/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d)
+[![a](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/stfu-onad/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/rank.svg)](https://make.fun/competitions/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d)
+[![a](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/stfu-onad/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/reward.svg)](https://make.fun/competitions/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d)
